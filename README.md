@@ -50,6 +50,8 @@ The t=0 treatment effect on small-grocery entry rate and large-format entry rate
 | t+1..t+4 (pooled) | +0.000341 (urban) | 0.185 | — | — |
 | M3 ATT(t>0) full controls | +0.000001 | 0.999 | — | — |
 
+![SNAP DiD Findings](outputs/snap_did_findings.png)
+
 Pre-trend test (stacked DiD, definitive): χ²=7.50, p=0.0575 — **PASS**. Parallel trends assumption holds.
 
 ### Finding 2 — Rural persistent effect (co-equal finding)
@@ -60,6 +62,8 @@ Rural counties (RUCC 4–9) show a genuine persistent effect that urban counties
 |---|---|---|---|---|---|
 | Rural (RUCC 4–9) | +0.005098 | <0.001 | **+0.001594** | **<0.001** | **+111%** |
 | Urban (RUCC 1–3) | +0.002543 | 0.001 | +0.000341 | 0.185 | null |
+
+![SNAP DiD Findings](outputs/snap_did_findings.png)
 
 Rural event-study post-period: t+2=+0.0024 (p=0.013), t+3=+0.0011 (p=0.029), t+4=+0.0017 (p=0.005). Urban post-period: all non-significant.
 
